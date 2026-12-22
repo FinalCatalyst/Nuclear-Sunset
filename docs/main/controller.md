@@ -10,8 +10,8 @@ We only support Steam users with Steam Input. Unfortunately there are no viable 
 
 :::tip Controller Configs Zip File
 Per the instructions below, copy/paste the folders from this file into your Nuclear Sunset/mods folder. 
-**[NS Controller Instructions.zip](https://github.com/user-attachments/files/36697483/NS.Controller.Instructions.-.December.2026.zip)**
+**[NS Controller Instructions.zip](https://github.com/user-attachments/files/36698296/NS.Controller.Instructions.-.December.2026.zip)**
 :::danger **REINSTALL AFTER EVERY UPDATE**
 :::
 
-<iframe src="https://drive.google.com/file/d/1RjZXQwb8s00Edf37uJQ3j9-C8VLpPs44/preview" width="974" height="900"></iframe>
+<iframe src="https://drive.google.com/file/d/1OYVtDXyaa0hHneEOChrgdF58wCC-dSen/preview" width="974" height="900"></iframe>
